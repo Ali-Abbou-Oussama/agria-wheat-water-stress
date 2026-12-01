@@ -31,7 +31,7 @@
 - [Installation](#installation)
 - [Utilisation](#utilisation)
 - [Structure du dépôt](#structure-du-dépôt)
-- [Auteurs](#auteurs) · [Licence](#licence) · [Contact](#contact)
+- [Auteurs et encadrement](#auteurs-et-encadrement) · [Licence](#licence) · [Contact](#contact)
 - [English summary](#english-summary)
 
 ---
@@ -277,10 +277,14 @@ agria-wheat-water-stress/
 └── LICENSE
 ```
 
-## Auteurs
+## Auteurs et encadrement
 
+**Auteurs**
 - **Oussama ALI ABBOU** — [@Ali-Abbou-Oussama](https://github.com/Ali-Abbou-Oussama)
-- **{{BINOME}}**
+- **Islam ROUBACHE**
+
+**Encadrant**
+- **Mohamed KECHAR**
 
 ## Licence
 
