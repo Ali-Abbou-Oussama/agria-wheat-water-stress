@@ -15,7 +15,9 @@
 
 | Silhouette (embeddings) | ROC-AUC | F1-score | Paramètres |
 |:---:|:---:|:---:|:---:|
-| **0,601** | **0,989** | **0,878** | 268 546 |
+| **0,601** ¹ | **0,989** | **0,878** | 268 546 |
+
+<sub>¹ 0,593 dans le mémoire ; voir la note dans <a href="#métriques-quantitatives">Métriques quantitatives</a>.</sub>
 
 ---
 
@@ -200,6 +202,8 @@ Le critère de choix n'est pas la perte de validation (minimale à l'époque 47,
 | Rappel | 0,804 |
 
 Le détail est dans [`results/metrics.json`](results/metrics.json).
+
+> **Note sur la silhouette.** 0,593 dans le mémoire, 0,601 en réexécutant le notebook 5 sans graine fixe (sous-échantillon aléatoire de 5 000 patches). La graine est désormais fixée (`SEED = 42`) dans le notebook 5 et dans [`scripts/compute_silhouette.py`](scripts/compute_silhouette.py), qui permet d'obtenir une valeur reproductible.
 
 ### Cartes spatiales de stress
 

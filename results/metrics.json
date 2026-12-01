@@ -11,12 +11,33 @@
     "checkpoint_ep40.pth": 0.2734,
     "last_model.pth (ep60)": 0.5986
   },
-  "silhouette_par_session": {"S2": 0.431, "S3": 0.376, "S4": 0.503, "S5": 0.567},
+  "silhouette_par_session": {
+    "S2": 0.431,
+    "S3": 0.376,
+    "S4": 0.503,
+    "S5": 0.567
+  },
   "weak_classifier_checkpoint": "best_model.pth (epoch 47) — voir README, section Limites",
   "roc_auc": 0.9891,
   "f1": 0.8781,
   "accuracy": 0.9396,
-  "precision": 0.9680,
+  "precision": 0.968,
   "recall": 0.8035,
-  "confusion_matrix": {"labels": ["sain", "stress"], "values": [[192760, 1924], [14210, 58121]]}
+  "confusion_matrix": {
+    "labels": [
+      "sain",
+      "stress"
+    ],
+    "values": [
+      [
+        192760,
+        1924
+      ],
+      [
+        14210,
+        58121
+      ]
+    ]
+  },
+  "silhouette_note": "0,593 dans le mémoire ; 0,601 en réexécutant le NB5 sans graine fixe (graine désormais fixée : SEED = 42)"
 }
