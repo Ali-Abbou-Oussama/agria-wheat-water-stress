@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "train_plot_ids": [
+    "10",
+    "11",
+    "12",
+    "14",
+    "15",
+    "24",
+    "25",
+    "26",
+    "27"
+  ],
+  "val_plot_ids": [
+    "13",
+    "22",
+    "23"
+  ],
+  "train_patches": 197401,
+  "val_patches": 69614,
+  "batch_size": 32,
+  "seuil_haut_stress": 0.08,
+  "seuil_bas_sain": -0.05,
+  "seuil_stress": 0.08,
+  "seuil_sain": -0.05,
+  "source_labels": "ndwi_raw brut [-1,1]",
+  "loading": "on-the-fly GeoTIFF",
+  "num_workers": 0
+}
