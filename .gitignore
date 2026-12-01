@@ -1,0 +1,52 @@
+# ── Données brutes (≈ 15 Go, GeoTIFF > 100 Mo) — voir data/README.md ──
+dataset/
+data/raw/
+*.tif
+*.tiff
+
+# ── Sorties intermédiaires régénérées par les notebooks ──
+output/
+output_notebook*/
+*.npy
+*.npz
+
+# ── Checkpoints : seul models/last_model.pth est versionné ──
+*.pth
+*.pt
+*.ckpt
+!models/last_model.pth
+
+# ── Python / Jupyter ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ── LaTeX (artefacts de compilation) ──
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.bbl
+*.blg
+*.lof
+*.lot
+
+# ── Système / IDE ──
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ── Secrets ──
+.env
+*.key
+credentials*.json
+kaggle.json

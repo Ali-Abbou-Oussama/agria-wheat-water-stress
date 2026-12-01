@@ -1,0 +1,13 @@
+# Python 3.11 — testé avec PyTorch 2.5.1 + CUDA 12.1 (RTX 4080 SUPER)
+# Pour le GPU, installer d'abord torch/torchvision depuis https://pytorch.org
+torch>=2.1
+torchvision>=0.16
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+pandas>=2.0
+matplotlib>=3.7
+rasterio>=1.3
+opencv-python>=4.8
+umap-learn>=0.5
+jupyter>=1.0
